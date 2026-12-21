@@ -1,1 +1,1 @@
-{"cleanUrls": true, "rewrites": [{"source": "/penny", "destination": "/"}, {"source": "/penny/:path*", "destination": "/:path*"}]}
+{"cleanUrls": true, "trailingSlash": false, "rewrites": [{"source": "/penny", "destination": "/"}, {"source": "/penny/:path*", "destination": "/:path*"}]}
