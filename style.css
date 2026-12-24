@@ -27,3 +27,8 @@ border-radius:8px;background:#fff}figcaption{font:italic .9375rem var(--serif);c
 .list .when{color:var(--soft);font-size:.875rem;margin:2px 0 10px}.list img{max-width:220px;height:auto;
 border:1px solid var(--line);border-radius:6px;background:#fff;display:block;margin:0 0 10px}
 .list p{font:1.0625rem/1.6 var(--serif);margin:0}
+.gallery{list-style:none;margin:0;padding:0}.gallery li{border-top:1px solid var(--line);padding:28px 0}
+.gallery figure{margin:0 0 14px}.gallery figure img{width:100%}.gallery h2{margin:0 0 2px}
+.gallery .when{color:var(--soft);font-size:.875rem;margin:0 0 8px}
+.gallery .rating{color:var(--brass);font-size:.9375rem;font-weight:600;margin:0 0 10px}
+.gallery .thoughts{font:1.125rem/1.75 var(--serif);margin:0}
